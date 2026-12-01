@@ -1,0 +1,36 @@
+# Entornos virtuales Python
+.venv/
+venv/
+ENV/
+env/
+
+# Caché y compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Respaldos y archivos pesados de SQL Server (>50 MB)
+*.bak
+*.mdf
+*.ldf
+*.trn
+
+# Variables de entorno y credenciales locales
+.env
+.env.*
+
+# Archivos temporales de sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.tmp
+~$*
+
+# Paquete comprimido y plantillas originales no versionadas
+INF432_PF_G99.zip
+docs/originales/
