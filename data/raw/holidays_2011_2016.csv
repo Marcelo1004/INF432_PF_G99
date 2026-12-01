@@ -1,0 +1,47 @@
+holiday_date,country_code,holiday_name,holiday_type
+2011-01-01,US,New Year's Day,Public
+2011-05-30,US,Memorial Day,Public
+2011-07-04,US,Independence Day,Public
+2011-09-05,US,Labor Day,Public
+2011-11-24,US,Thanksgiving Day,Public
+2011-11-25,US,Black Friday,Commercial
+2011-12-25,US,Christmas Day,Public
+2012-01-01,US,New Year's Day,Public
+2012-05-28,US,Memorial Day,Public
+2012-07-04,US,Independence Day,Public
+2012-09-03,US,Labor Day,Public
+2012-11-22,US,Thanksgiving Day,Public
+2012-11-23,US,Black Friday,Commercial
+2012-12-25,US,Christmas Day,Public
+2013-01-01,US,New Year's Day,Public
+2013-05-27,US,Memorial Day,Public
+2013-07-04,US,Independence Day,Public
+2013-09-02,US,Labor Day,Public
+2013-11-28,US,Thanksgiving Day,Public
+2013-11-29,US,Black Friday,Commercial
+2013-12-25,US,Christmas Day,Public
+2014-01-01,US,New Year's Day,Public
+2014-05-26,US,Memorial Day,Public
+2014-07-04,US,Independence Day,Public
+2014-09-01,US,Labor Day,Public
+2014-11-27,US,Thanksgiving Day,Public
+2014-11-28,US,Black Friday,Commercial
+2014-12-25,US,Christmas Day,Public
+2015-01-01,US,New Year's Day,Public
+2015-05-25,US,Memorial Day,Public
+2015-07-04,US,Independence Day,Public
+2015-09-07,US,Labor Day,Public
+2015-11-26,US,Thanksgiving Day,Public
+2015-11-27,US,Black Friday,Commercial
+2015-12-25,US,Christmas Day,Public
+2016-01-01,US,New Year's Day,Public
+2016-05-30,US,Memorial Day,Public
+2016-07-04,US,Independence Day,Public
+2016-09-05,US,Labor Day,Public
+2016-11-24,US,Thanksgiving Day,Public
+2016-11-25,US,Black Friday,Commercial
+2016-12-25,US,Christmas Day,Public
+2011-07-01,CA,Canada Day,Public
+2012-07-01,CA,Canada Day,Public
+2013-07-01,CA,Canada Day,Public
+2014-07-01,CA,Canada Day,Public

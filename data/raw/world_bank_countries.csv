@@ -1,0 +1,16 @@
+country_code,country_name,region,income_group
+US,United States,North America,High income
+us ,United States,North America,High income
+CA,Canada,North America,High income
+FR,France,Europe & Central Asia,High income
+DE,Germany,Europe & Central Asia,High income
+AU,Australia,East Asia & Pacific,High income
+GB,United Kingdom,Europe & Central Asia,High income
+MX,Mexico,Latin America & Caribbean,Upper middle income
+ES,Spain,Europe & Central Asia,High income
+BR,Brazil,Latin America & Caribbean,Upper middle income
+BO,Bolivia,Latin America & Caribbean,Lower middle income
+AR,Argentina,Latin America & Caribbean,Upper middle income
+CL,Chile,Latin America & Caribbean,High income
+JP,Japan,East Asia & Pacific,High income
+CN,China,East Asia & Pacific,Upper middle income
