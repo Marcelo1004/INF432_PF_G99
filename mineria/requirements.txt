@@ -1,0 +1,15 @@
+# Dependencias reproducibles de Minería de Datos (INF432 - Grupo 99)
+numpy>=2.0,<3.0
+pandas>=2.2,<4.0
+scipy>=1.13,<2.0
+matplotlib>=3.9,<4.0
+seaborn>=0.13,<1.0
+scikit-learn>=1.5,<2.0
+statsmodels>=0.14,<1.0
+prophet>=1.1.6,<2.0
+holidays>=0.50
+SQLAlchemy>=2.0,<3.0
+pyodbc>=5.1,<6.0
+ipykernel>=6.29
+jupyter>=1.0
+nbconvert>=7.16
